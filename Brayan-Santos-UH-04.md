@@ -2,13 +2,6 @@
 
 Como adoptante quiero crear una reseña con comentario y calificación sobre mi adopción, para compartir mi experiencia y ayudar a otras personas a decidir con confianza.
 
-## Uso
-
-Abrir la página con el id de la adopción:
-
-```
-reviews.html?adoption=<id>
-```
 
 Si la URL no trae un `adoption` numérico, la página muestra el aviso "Falta la adopción" y no hace ninguna petición al back.
 
