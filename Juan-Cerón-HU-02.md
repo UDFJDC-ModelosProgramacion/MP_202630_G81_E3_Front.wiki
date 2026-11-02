@@ -26,5 +26,8 @@ Implementa en el front la HU02: el administrador puede registrarse con su nombre
 - Asociación repetida: si ya está asociado al refugio, se muestra el mensaje “El administrador ya está asociado con este refugio”.
 - Eliminar administrador: el sistema no permite eliminarlo mientras tenga refugios asociados e informa el motivo.
 
+#Pull request to Develop
+<img width="1845" height="97" alt="imagen" src="https://github.com/user-attachments/assets/c6743598-a35d-4d01-88e6-33f205e2d486" />
+
 # Pull request to Main
 <img width="955" height="112" alt="imagen" src="https://github.com/user-attachments/assets/fd6cc6fc-ebc4-4d08-9e72-30f6f1806a6b" />
