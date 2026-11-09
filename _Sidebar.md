@@ -18,6 +18,7 @@
 
 ## Third UH evidences
 - [Brayan Santos UH 05](Brayan-Santos-UH-05)
-
+- [Juan Avila UH 12](Juan-Avila-UH-12)
+- [Juan Avila UH 13](Juan-Avila-UH-13)
 
 
