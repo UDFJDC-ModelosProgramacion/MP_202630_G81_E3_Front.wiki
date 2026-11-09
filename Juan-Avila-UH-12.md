@@ -1,3 +1,5 @@
+## HU‐12: Consultar el historial de eventos de una mascota
+
 Como usuario quiero ver el historial de eventos de una mascota, ordenado cronológicamente y filtrable por tipo, para conocer los hechos relevantes de su vida.
 
 ### Pull request branch
