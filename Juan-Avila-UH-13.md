@@ -1,3 +1,5 @@
+## HU‐13: Consultar la raza de una mascota
+
 Como usuario quiero ver el nombre y la descripción de la raza de una mascota para conocer sus características generales y saber si se ajusta a lo que busco.
 
 ### Pull request branch
