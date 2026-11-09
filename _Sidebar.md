@@ -1,4 +1,7 @@
 # Los recursivos
+## User Histories
+- [HU Design](HU-Design)
+- [HU Detail](HU-Detail)
 ## Jenkins
 - [First UH week](First-UH-week)
 
